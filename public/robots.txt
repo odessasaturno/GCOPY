@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Disallow crawling of pages that require login or are for content creation/editing
+Disallow: /#/profile
+Disallow: /#/create-thread
+Disallow: /#/thread/*/edit
+Disallow: /#/post/*/edit
+Disallow: /#/create-forum
+Disallow: /#/forums/*/edit
+Disallow: /#/forums/*/create-topic
+Disallow: /#/topics/*/edit
+
+Sitemap: https://goryhub.com/sitemap.xml
